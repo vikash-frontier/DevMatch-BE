@@ -1,0 +1,19 @@
+{
+  "name": "devmatch-be",
+  "version": "1.0.0",
+  "description": "A dev matching app",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js"
+  },
+  "keywords": [
+    "node.js",
+    "javascript"
+  ],
+  "author": "Vikash",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
